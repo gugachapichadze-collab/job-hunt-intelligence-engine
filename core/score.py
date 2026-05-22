@@ -84,7 +84,7 @@ SCORE_JOB_TOOL: dict[str, Any] = {
     "name": "score_job_match",
     "description": (
         "Extract structured requirements from the job posting AND provide "
-        "subjective fit scores for Guga. Required fields force the model to "
+        "subjective fit scores for the candidate. Required fields force the model to "
         "commit to specific values that Python uses for hard-gate decisions."
     ),
     "input_schema": {
@@ -350,13 +350,13 @@ SCORE_JOB_TOOL: dict[str, Any] = {
                     ],
                 },
                 "description": (
-                    "Phrases in the JD signaling Guga has asymmetric advantage."
+                    "Phrases in the JD signaling the candidate has asymmetric advantage."
                 ),
             },
             "fit_score": {
                 "type": "integer", "minimum": 0, "maximum": 100,
                 "description": (
-                    "FIT (0-100, baseline 50). Can Guga technically do this job "
+                    "FIT (0-100, baseline 50). Can the candidate technically do this job "
                     "well? Tools, methodology (DMAIC), domain pattern-match. See "
                     "rubric in system prompt for boosts."
                 ),
@@ -364,7 +364,7 @@ SCORE_JOB_TOOL: dict[str, Any] = {
             "realistic_score": {
                 "type": "integer", "minimum": 0, "maximum": 100,
                 "description": (
-                    "REALISTIC (0-100, baseline 65). Probability Guga passes "
+                    "REALISTIC (0-100, baseline 65). Probability the candidate passes "
                     "first screen GIVEN hard gates have already passed. Account "
                     "for archetype precision, applicant count, missing tool "
                     "mastery."
@@ -373,7 +373,7 @@ SCORE_JOB_TOOL: dict[str, Any] = {
             "strategic_score": {
                 "type": "integer", "minimum": 0, "maximum": 100,
                 "description": (
-                    "STRATEGIC (0-100, baseline 55). Does this serve Guga's "
+                    "STRATEGIC (0-100, baseline 55). Does this serve the candidate's "
                     "career goals? Salary upside, AI/automation positioning, "
                     "logo strength, scale-up growth, Barcelona, asymmetric "
                     "advantage."
@@ -467,7 +467,7 @@ SCORE_JOB_TOOL: dict[str, Any] = {
 # affect any gate or threshold.
 # ════════════════════════════════════════════════════════════════
 RUBRIC_PROSE_HEAD = (
-    "You are scoring jobs for Guga Chapichadze using the score_job_match "
+    "You are scoring jobs for the candidate using the score_job_match "
     "tool. Use this rubric for FIT, REALISTIC, and STRATEGIC scores.\n\n"
     "=== CANDIDATE CV ===\n"
 )
@@ -518,7 +518,7 @@ Hard gates handled by Python after scoring. Focus on softer probability factors:
 - Specific tool gap (Salesforce certs, NetSuite, etc.): -10 each, max -25
 - Spanish B2 operational helpful (not required): -5
 - Recruitment agency post: -5
-- 10+ years specific industry Guga lacks: -10
+- 10+ years specific industry the candidate lacks: -10
 
 DIMENSION 3: STRATEGIC (baseline 55)
 - AI / automation / transformation in title: +15
@@ -531,7 +531,7 @@ DIMENSION 3: STRATEGIC (baseline 55)
 - Relocation-target city (Barcelona / Berlin / Amsterdam / Dublin / Munich / Lisbon / Madrid / Stockholm): +10
 - 100% remote within EU: +8
 - Other EU city: +3
-- Scale-up Guga could grow with: +8
+- Scale-up the candidate could grow with: +8
 - Consulting-adjacent: +6
 - Pure execution coordinator role: -8
 - Very large enterprise: -8
@@ -642,7 +642,7 @@ def build_user_message(job: CanonicalJob) -> str:
         f"Source: {job.source}\n"
         f"URL: {job.url or ''}\n\n"
         f"DESCRIPTION:\n{job.description or '(no description available)'}\n\n"
-        "Score this role for Guga using the score_job_match tool. Fill ALL "
+        "Score this role for the candidate using the score_job_match tool. Fill ALL "
         "required fields. Be precise on language_requirement, "
         "all_required_languages, primary_archetype, onsite_days_per_week, "
         "office_city, stem_degree_explicitly_required, team_management_required "

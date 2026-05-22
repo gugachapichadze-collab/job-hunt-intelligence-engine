@@ -27,8 +27,8 @@ Acceptance (BUILD-PLAN Step 3):
 Usage:
   python db/migrate.py --db jobs.db
   python db/merge_legacy.py \\
-      --local  ~/Documents/GugaBrain/job_hunt/jobs.db \\
-      --github ~/Documents/GugaBrain/GugaBrain/_job-hunt-state/jobs.db \\
+      --local  ~/jobhunt/legacy-local/jobs.db \\
+      --github ~/jobhunt/legacy-github/jobs.db \\
       --out    jobs.db
 """
 

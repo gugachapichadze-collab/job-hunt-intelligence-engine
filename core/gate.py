@@ -20,7 +20,7 @@ corrections the architecture requires:
     through (enum got english_only). v4 also checks the all_required_languages
     array against profile.languages_blocking_if_required.
 
-Candidate-specific gate policy (set by Guga, 2026-05-21):
+Candidate-specific gate policy (set by the candidate, 2026-05-21):
   - The entry/junior SENIORITY gate is removed. A genuinely junior role is
     no longer auto-rejected; it scores on merit and surfaces as MAYBE/REJECT.
     The AI fit score still reflects that a junior role is a weaker fit for a
@@ -73,7 +73,7 @@ BLOCKING_TOOL_ENUMS = {
 
 BLOCKING_SENIORITY_ENUMS = {
     # v3.1.11: 'director' removed — director-titled scaleup roles are in-band.
-    # 2026-05-21 (Guga): 'entry_or_intern' removed — junior roles are no longer
+    # 2026-05-21 (maintainer): 'entry_or_intern' removed — junior roles are no longer
     # auto-killed; they score on merit and surface as MAYBE/REJECT. Only
     # VP/C-level remains gated (genuinely out of band for an ops IC/manager).
     "vp_or_c_level",
@@ -228,7 +228,7 @@ def apply_hard_gates(score: ScoreResult, profile: dict, rubric: dict) -> list[st
 
     # ── seniority gate ──────────────────────────────────────────────────
     # Only VP/C-level remains gated. The entry/junior gate was removed
-    # 2026-05-21 (Guga) — junior roles score on merit, never auto-killed.
+    # 2026-05-21 (maintainer) — junior roles score on merit, never auto-killed.
     seniority = (x.get("seniority_actual") or "").lower()
     if seniority in BLOCKING_SENIORITY_ENUMS:
         violations.append(f"seniority_gate: {seniority}")
@@ -247,7 +247,7 @@ def apply_hard_gates(score: ScoreResult, profile: dict, rubric: dict) -> list[st
             violations.append(f"employment_gate: {emp}")
 
     # ── non-EU business-hours gate ──────────────────────────────────────
-    # Disabled in rubric.yaml (Guga, 2026-05-21): a non-EU-hours role is not
+    # Disabled in rubric.yaml (the candidate, 2026-05-21): a non-EU-hours role is not
     # gated and carries no penalty — it scores on merit. The schema also has
     # no dedicated business-hours field, so this remains a no-op while
     # disabled; documented so it isn't mistaken for a miss.
@@ -296,7 +296,7 @@ def apply_soft_penalties(
         reasons.append(f"boost: asymmetric advantage +{boost} ({len(signals)} signals)")
 
     # ── relocation on-site soft penalty (Bug 21) ────────────────────────
-    # On-site in a relocation city. relocation_soft_penalty is 0 (Guga,
+    # On-site in a relocation city. relocation_soft_penalty is 0 (the candidate,
     # 2026-05-21) so this is currently a no-op; the code stays so a future
     # YAML edit can re-enable a penalty without a code change (Law 6).
     onsite_days = x.get("onsite_days_per_week")

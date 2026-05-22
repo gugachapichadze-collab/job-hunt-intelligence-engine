@@ -55,7 +55,7 @@ from core.score import (APIUnavailableError, CreditExhaustedError,
 from core.scrape import fetch_descriptions, scrape_listings
 
 CONFIG_DIR = ROOT / "config"
-ENV_PATH = Path.home() / ".config" / "guga" / ".env"
+ENV_PATH = Path.home() / ".config" / "jobhunt" / ".env"
 BUILD_VERSION = "4.0.0"
 
 # Circuit breaker: if this many jobs in a row come back ScoreError, the
@@ -462,7 +462,7 @@ def html_to_text(raw_html: str) -> str:
 
 
 def _load_env(env_path: Path) -> dict:
-    """Parse ~/.config/guga/.env (file-first), fall back to the environment."""
+    """Parse ~/.config/jobhunt/.env (file-first), fall back to the environment."""
     vals: dict = {}
     if env_path.is_file():
         for line in env_path.read_text(encoding="utf-8").splitlines():
@@ -536,7 +536,7 @@ def main(argv=None) -> int:
     call_model = make_anthropic_caller(client, system_prompt)
 
     # The v4 engine ALWAYS uses its own merged DB at job_hunt_v4/jobs.db.
-    # DB_PATH in the shared ~/.config/guga/.env belongs to the OLD v3.1.x
+    # DB_PATH in the shared ~/.config/jobhunt/.env belongs to the OLD v3.1.x
     # engine (different schema, no `runs` table) and is deliberately ignored.
     db_path = ROOT / "jobs.db"
     if not db_path.is_file():
@@ -570,7 +570,7 @@ def main(argv=None) -> int:
                    if token and chat_id else None)
         vault_writer = _fs_writer
         vault_root = (env.get("VAULT_ROOT")
-                      or str(Path.home() / "Documents/GugaBrain/GugaBrain"))
+                      or str(Path.home() / "jobhunt-vault"))
         day = datetime.now().strftime("%Y-%m-%d")
         day_dir = str(Path(vault_root) / "01-CAREER" / "Job Search"
                       / "Auto-Screened" / day)

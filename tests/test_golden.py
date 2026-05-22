@@ -14,7 +14,7 @@ Two assertions, BOTH must hold for the suite to pass:
   (a) verdict match >= 90% of fixtures.
   (b) ZERO false-REJECTs — no fixture whose accepted verdicts are APPLY/MAYBE
       may come back REJECT. A false REJECT is the catastrophic error: the
-      engine killing a real match. (Guga's overriding golden-set principle.)
+      engine killing a real match. (the candidate's overriding golden-set principle.)
 
 COST: this calls the live Anthropic API once per fixture (18 calls — Haiku,
 prompt-cached). Top up API credits before running.
@@ -34,7 +34,7 @@ sys.path.insert(0, str(ROOT))
 
 GOLDEN_DIR = Path(__file__).resolve().parent / "golden_set"
 CONFIG_DIR = ROOT / "config"
-ENV_PATH = Path.home() / ".config" / "guga" / ".env"
+ENV_PATH = Path.home() / ".config" / "jobhunt" / ".env"
 DESC_MARKER = "# --- FULL DESCRIPTION BELOW ---"
 MATCH_THRESHOLD = 0.90
 
@@ -122,7 +122,7 @@ def _looks_like_key(value: str) -> bool:
 def _read_api_key() -> str:
     """Resolve ANTHROPIC_API_KEY.
 
-    The ~/.config/guga/.env file is preferred over the process environment,
+    The ~/.config/jobhunt/.env file is preferred over the process environment,
     so a stale exported shadow variable cannot win over the configured key
     (the old engine's load_dotenv(override=True) fix). Returns the first
     source that looks like a real key; if none do, returns the first
