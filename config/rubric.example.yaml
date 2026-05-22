@@ -1,0 +1,77 @@
+# ════════════════════════════════════════════════════════════════
+# rubric.example.yaml — the scoring brain, as data.
+#
+# Copy to `rubric.yaml` and tune. Never tune scoring in Python.
+# Every change should be validated by the golden-set test before it ships.
+# ════════════════════════════════════════════════════════════════
+
+# Bump ONLY when a change here alters verdicts. The dedup stage re-scores any
+# job whose latest score has a different scoring_logic_version.
+scoring_logic_version: v4.0.0
+
+# composite = weighted blend of the three LLM-produced axis scores (0–100).
+#   composite = round(fit*0.35 + realistic*0.30 + strategic*0.35)
+weights:
+  fit: 0.35            # experience / skills match to the role
+  realistic: 0.30      # realistic odds of interview + offer
+  strategic: 0.35      # career positioning value
+
+# Verdict thresholds applied to composite + axis scores.
+thresholds:
+  apply:
+    composite_min: 72
+    realistic_min: 55
+  maybe:
+    composite_min: 55
+  # composite below maybe.composite_min  ->  REJECT
+
+# Hard gates: a matched rule forces verdict REJECT. Every gate fires a
+# ledger row with its reason — nothing is killed invisibly.
+hard_gates:
+  language_required:              # role hard-requires a blocking language
+    enabled: true
+  location_onsite_outside_scope:  # onsite/hybrid outside home + relocation cities
+    enabled: true
+  credential_required:            # role hard-requires an excluded credential
+    enabled: true
+  stem_degree_required:           # role hard-requires a STEM degree
+    enabled: true
+  contractor_only:                # contractor-only, no employment relationship
+    enabled: true
+  non_eu_business_hours:          # non-local working hours
+    enabled: false
+
+# Soft penalties: subtracted from composite, never force REJECT.
+soft_penalties:
+  team_management_required: 3
+  adjacent_archetype_primary: 4
+  adjacent_archetype_secondary: 2
+  enterprise_scale_gap: 4
+  salary_below_floor: 6
+
+# Archetype classification. 'core' = on-target; 'adjacent' = penalised soft;
+# 'off_target' roles score low on fit by construction.
+archetypes:
+  core:
+    - operations
+    - strategy_and_operations
+    - chief_of_staff
+    - process_excellence
+    - business_operations
+    - founders_associate
+    - ai_operations
+    - transformation
+  adjacent:
+    - program_management
+    - project_management
+    - implementation
+    - customer_operations
+    - revenue_operations
+  off_target:
+    - people_ops
+    - hr
+    - sales
+    - marketing
+    - engineering
+    - finance_specialist
+    - product_management

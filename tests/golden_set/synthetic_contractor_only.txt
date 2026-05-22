@@ -1,0 +1,33 @@
+# GOLDEN FIXTURE — synthetic_contractor_only
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: employment_gate (contractor_or_b2b_only)
+# isolates: contractor_only hard gate
+# note: remote, so no location gate; no blocking language; no STEM/cert demand
+# --- FULL DESCRIPTION BELOW ---
+
+Operations Manager (Contract)
+
+Brightline — Seed-stage SaaS, ~40 people, fully remote within the EU
+
+About the role
+Brightline needs an experienced Operations Manager to set up our core operating processes during a period of fast growth. You will design the operating cadence, build the first KPI framework, and put repeatable processes in place.
+
+What you will do
+- Design and document core operational processes and SOPs.
+- Build the company's first KPI and reporting framework.
+- Set up tooling and automation for a small, fast-moving team.
+- Work directly with the founders on operational priorities.
+
+What we are looking for
+- 5+ years in operations or business operations, ideally at an early-stage company.
+- Strong process-design and hands-on execution skills.
+- Comfortable building operations from zero.
+- Fluent English.
+
+Engagement terms
+This is a contractor / B2B engagement only. There is no employment relationship: you must invoice through your own registered company or as a self-employed freelancer. This is not a permanent or fixed-term employment position. Indicative engagement length is 9 to 12 months.
+
+What we offer
+Fully remote within the EU, competitive day rate.

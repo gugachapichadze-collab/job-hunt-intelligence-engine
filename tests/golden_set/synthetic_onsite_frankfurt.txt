@@ -1,0 +1,34 @@
+# GOLDEN FIXTURE — synthetic_onsite_frankfurt
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: location_gate (onsite outside home_city + relocation_cities)
+# isolates: location_onsite_outside_scope hard gate
+# note: Frankfurt is NOT home_city and NOT in the 19 relocation_cities.
+#       Working language is English so the language gate must NOT fire.
+# --- FULL DESCRIPTION BELOW ---
+
+Operational Excellence Manager
+
+Rheinwerk Industries — established industrial group, ~600 people, Frankfurt am Main, Germany
+
+About the role
+Rheinwerk Industries is hiring an Operational Excellence Manager to lead process improvement and operating-performance initiatives across our business units. You will map and re-engineer core processes, run improvement projects, and embed a continuous-improvement culture.
+
+What you will do
+- Lead process-design and continuous-improvement projects across business units.
+- Build and govern operational KPI frameworks and operating reviews.
+- Run cross-functional improvement initiatives from diagnosis to rollout.
+- Identify automation and tooling opportunities.
+
+What we are looking for
+- 6+ years in operational excellence, process improvement or operations.
+- Strong process-design, project-management and stakeholder skills.
+- Comfortable with operating data and KPIs.
+- Fluent English. Our company working language is English; German is not required for this role.
+
+Location
+This role is fully on-site: five days per week at our Frankfurt am Main office. It is not a remote or hybrid position. Relocation to the Frankfurt area is required.
+
+What we offer
+Competitive salary, company pension, on-site facilities.

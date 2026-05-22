@@ -1,0 +1,31 @@
+# GOLDEN FIXTURE — synthetic_pmp_prince2_required
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: credential_gate (pmp / prince2)
+# isolates: credential_required hard gate
+# note: remote, so no location gate; no language requirement beyond English
+# --- FULL DESCRIPTION BELOW ---
+
+Program Manager, Business Operations
+
+Vantio — Series B health-tech, ~300 people, remote within the EU
+
+About the role
+We are hiring a Program Manager to run cross-functional operational programs: planning, execution, governance and reporting across our delivery and go-to-market teams.
+
+What you will do
+- Plan and run cross-functional operational programs end to end.
+- Build governance, status reporting and operating cadences.
+- Manage dependencies, risks and stakeholders across departments.
+- Drive process improvement and automation within the programs you own.
+
+What we are looking for
+- 6+ years in program management, project management or operations at a technology company.
+- Strong stakeholder-management and structured-execution skills.
+- Comfortable with operating data and KPIs.
+- An active PMP or PRINCE2 Practitioner certification is mandatory for this role. Applications without one of these certifications will not be considered.
+- Fluent English.
+
+What we offer
+Remote within the EU, competitive salary and equity, certification renewal budget.

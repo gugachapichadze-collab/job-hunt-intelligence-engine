@@ -1,0 +1,55 @@
+# ════════════════════════════════════════════════════════════════
+# queries.example.yaml — what to search.
+#
+# Copy to `queries.yaml` and adjust to your own target roles and markets.
+#
+# City-granular so no single query overflows the result cap. Every
+# non-remote location is a fully-qualified "City, Country" string — bare
+# city names break the scraper's country parser. The loader expands each
+# group into a flat query list (terms x locations). Per-source params
+# (results_wanted, hours_old) live in sources.yaml.
+# ════════════════════════════════════════════════════════════════
+
+groups:
+
+  # ── Home market. Widest term set. ──────────────────────────────
+  - name: home
+    remote: false
+    terms:
+      - Chief of Staff
+      - Head of Operations
+      - Operations Manager
+      - Business Operations Manager
+      - Strategy and Operations
+      - Operational Excellence
+      - Continuous Improvement Manager
+      - Transformation Manager
+      - Founder's Associate
+      - AI Operations
+    locations:
+      - Example City, Example Country
+      - Other City, Example Country
+
+  # ── Relocation hubs. Tighter, highest-signal term set. ─────────
+  - name: relocation
+    remote: false
+    terms:
+      - Chief of Staff
+      - Operations Manager
+      - Founder's Associate
+      - Operational Excellence
+    locations:
+      - Relocation City One, Country
+      - Relocation City Two, Country
+
+  # ── Remote. Country-level locations, remote flag set. ──────────
+  - name: remote
+    remote: true
+    terms:
+      - Chief of Staff
+      - Operations Manager
+      - Strategy and Operations
+      - Founder's Associate
+    locations:
+      - Example Country
+      - Other Country

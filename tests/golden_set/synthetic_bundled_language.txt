@@ -1,0 +1,32 @@
+# GOLDEN FIXTURE — synthetic_bundled_language
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: language_gate (bundled_required german)
+# isolates: language_required hard gate — bundled all_required_languages array (Bug 11)
+# note: language is phrased as a "German AND English" bundle so the single
+#       language_requirement enum may read english-inclusive; the bundled
+#       array must still catch german. Remote, so no location gate.
+# --- FULL DESCRIPTION BELOW ---
+
+Business Operations Manager
+
+Pluesch — direct-to-consumer brand, ~140 people, fully remote within the EU
+
+About the role
+Pluesch is looking for a Business Operations Manager to drive efficiency across our operations: process improvement, KPI ownership, automation, and cross-functional project delivery. This is a hands-on operating role reporting to the COO.
+
+What you will do
+- Design and continuously improve operational workflows and SOPs.
+- Own the operational KPI framework and weekly operating reviews.
+- Lead improvement and automation projects from diagnosis to rollout.
+- Coordinate execution across Marketing, Supply Chain and Customer teams.
+
+What we are looking for
+- 5+ years in business operations, operations or process improvement.
+- Strong process-design, project-management and data skills.
+- A hands-on operator comfortable moving fast in a scaling company.
+- Working languages: you are fully fluent in both German and English. Both languages are used every day with our teams and suppliers, and professional fluency in both German and English is required for this role.
+
+What we offer
+Fully remote within the EU, competitive salary, equity, flexible hours.

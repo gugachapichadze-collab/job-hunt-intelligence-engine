@@ -1,0 +1,55 @@
+# ════════════════════════════════════════════════════════════════
+# profile.example.yaml — who the candidate is.
+#
+# Strategy as data: change your situation here, never in Python.
+# Copy this file to `profile.yaml` and fill in your own details.
+# `profile.yaml` is git-ignored — it never enters version control.
+#
+# The values below are a GENERIC EXAMPLE, not a real person.
+# ════════════════════════════════════════════════════════════════
+
+home_city: example_city         # on-site here = no location penalty
+
+# On-site/hybrid roles in these cities are NOT gated and NOT penalised
+# beyond `relocation_soft_penalty`. List every city you would relocate to.
+# On-site/hybrid OUTSIDE this list (and outside home_city) is a hard gate.
+relocation_cities:
+  - example_city_two
+  - example_city_three
+
+# On-site in a relocation city is allowed (no gate) but carries this
+# strategic-score penalty: relocation is real friction. Set 0 for none.
+relocation_soft_penalty: 8
+
+# Salary — the floor is the hard bottom. Most postings hide salary, so this
+# is used softly (see rubric.soft_penalties.salary_below_floor), not as a gate.
+salary_floor_eur: 30000
+salary_target_band: [35000, 65000]
+
+# Languages you can satisfy a hard requirement in.
+languages_fluent:
+  - english
+
+# A role that HARD-REQUIRES a language NOT in languages_fluent and listed
+# here is gated to REJECT — it is genuinely undoable. List the languages
+# common in your target market that you do NOT speak.
+languages_blocking_if_required:
+  - german
+  - french
+  - dutch
+
+# On-target role titles — used by the scorer for archetype anchoring.
+anchor_titles:
+  - operations manager
+  - head of operations
+  - business operations manager
+  - strategy and operations
+  - chief of staff
+  - program manager
+
+# Credentials/skills you do NOT have. A role that HARD-REQUIRES one of
+# these is gated to REJECT. Use stable enum-style identifiers.
+hard_exclusions:
+  - sap_deep
+  - salesforce_deep
+  - pmp

@@ -1,0 +1,32 @@
+# Job Hunt Engine — git ignore
+
+# ── Secrets — never commit ──────────────────────────────────────
+.env
+*.env
+
+# ── Personal configuration — only the .example templates are tracked ──
+config/profile.yaml
+config/rubric.yaml
+config/sources.yaml
+config/queries.yaml
+config/cv.md
+
+# ── Databases — never commit ────────────────────────────────────
+*.db
+_dryrun_scratch.db
+jobs.dryrun.db
+
+# ── Run artifacts ───────────────────────────────────────────────
+logs/
+dryrun_output/
+*.log
+
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# ── OS ──────────────────────────────────────────────────────────
+.DS_Store

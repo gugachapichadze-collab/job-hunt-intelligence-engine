@@ -1,0 +1,34 @@
+# ════════════════════════════════════════════════════════════════
+# sources.example.yaml — per-source scraping parameters.
+# Copy to `sources.yaml` and adjust.
+# ════════════════════════════════════════════════════════════════
+
+linkedin:
+  enabled: true
+  results_wanted: 50        # per query; keep queries city-granular so no
+                            # single query overflows the result cap
+  hours_old: 168            # lookback window in hours (168 = 7 days).
+                            # A daily run can drop this to 48; dedup absorbs
+                            # the overlap.
+  # Descriptions are NOT fetched at this stage. They are fetched for
+  # survivors only, after the prefilter (see pipeline stage 5).
+
+remotive:
+  enabled: true
+  categories:
+    - software-dev
+    - product
+    - business
+    - project-management
+    - customer-support
+    - data
+    - all-others
+  # A Remotive job passes only if its location text matches one of these
+  # (case-insensitive substring). Keep this broad for your target region.
+  location_allowlist:
+    - worldwide
+    - anywhere
+    - europe
+    - emea
+    - european union
+    - eu

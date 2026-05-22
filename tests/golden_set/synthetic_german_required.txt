@@ -1,0 +1,32 @@
+# GOLDEN FIXTURE — synthetic_german_required
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: language_gate (german_required)
+# isolates: language_required hard gate — single language_requirement enum
+# note: Berlin is a relocation city, so the location gate must NOT fire here
+# --- FULL DESCRIPTION BELOW ---
+
+Head of Operations
+
+Tarif One — Series A fintech, ~85 people, Berlin (hybrid, 2 days per week in office)
+
+About the role
+Tarif One is building modern billing infrastructure for European utilities. We are looking for a Head of Operations to own and scale our internal operations: process design, vendor management, the operating cadence, and cross-functional execution.
+
+What you will do
+- Own and continuously improve core operational processes and the company operating rhythm.
+- Build the KPI and reporting framework that leadership runs the business on.
+- Lead operational projects across Product, Finance and Customer teams.
+- Identify and implement automation and tooling improvements.
+- Partner closely with the founders on planning and execution.
+
+What we are looking for
+- 6+ years in operations, business operations or strategy-and-operations, ideally at a scaleup.
+- Proven process-design and project-management ability.
+- Strong with data, KPIs and operating reviews.
+- Fluent German at C1 level minimum is required. You will work every day with German-speaking teams, partners and regulators, and German is the primary working language of this role. English alone is not sufficient.
+- Professional English in addition to German.
+
+What we offer
+Hybrid in Berlin, two days per week in the office. Competitive salary and equity, relocation support.

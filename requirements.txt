@@ -1,0 +1,19 @@
+# Job Hunt Engine v4 — runtime dependencies
+# Install:  pip install -r requirements.txt
+#
+# The v4 core modules and the test suite are pure Python stdlib.
+# These third-party packages are imported lazily, only where needed:
+#   pyyaml         — config/loader.py  (reads the 4 config YAML files)
+#   python-jobspy  — core/scrape.py    (LinkedIn job listings scraper)
+#   requests       — core/scrape.py, pipeline.py  (description fetch, Telegram)
+#   anthropic      — core/score.py     (live AI scoring via Claude Haiku)
+#
+# CI (.github/workflows/tests.yml) installs ONLY pyyaml — the offline test
+# suite needs nothing else. jobspy / requests / anthropic are required only
+# for a real production run (pipeline.py without --dry-run) and the live
+# golden-set test.
+
+pyyaml>=6.0
+python-jobspy>=1.1.80
+requests>=2.31
+anthropic>=0.40

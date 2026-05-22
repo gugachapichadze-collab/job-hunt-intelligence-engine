@@ -1,0 +1,34 @@
+# GOLDEN FIXTURE — synthetic_stem_required
+# provisional_bucket: reject  (synthetic — bucket IS the answer key)
+# url: SYNTHETIC — hand-written gate-isolation fixture (Step 9b)
+# expected_verdict: REJECT
+# expected_gate: stem_degree_gate
+# isolates: stem_degree_required hard gate
+# --- FULL DESCRIPTION BELOW ---
+
+Operations Excellence Manager
+
+Helix Cloud — Series B B2B SaaS, ~220 people, remote-first within the EU
+
+About the role
+We are hiring an Operations Excellence Manager to own process design, KPI governance and continuous improvement across our go-to-market and delivery organisation. You will map and re-engineer core workflows, build the company operating cadence, and drive measurable efficiency gains as we scale.
+
+What you will do
+- Design, document and continuously improve operational processes and SOPs across departments.
+- Build and govern the company-wide KPI framework and turn operating data into decisions.
+- Lead cross-functional improvement projects end to end, from diagnosis through rollout and adoption.
+- Identify automation opportunities and partner with Data and Engineering to implement them.
+- Act as the bridge between strategy and day-to-day execution.
+
+What we are looking for
+- 6+ years in operations, strategy-and-operations, business operations or process excellence at a fast-growing technology company.
+- Strong process-design, project-management and stakeholder-management skills.
+- Comfortable working with data and defining KPIs to measure performance.
+- A hands-on operator who moves from strategy to execution quickly.
+- You hold a Master's degree in Engineering, Physics, Mathematics, Statistics or another STEM discipline. A STEM Master's is a strict, non-negotiable requirement for this position and applications without one will not be reviewed.
+- Full professional fluency in English.
+
+What we offer
+Remote-first within the EU, competitive base salary and equity, annual learning budget, 28 days holiday.
+
+Helix Cloud is an equal-opportunity employer.
